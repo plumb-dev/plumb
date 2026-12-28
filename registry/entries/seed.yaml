@@ -32,14 +32,14 @@
   languages: [ "python", "typescript", "javascript", "go", "ruby" ]
 
   assay:
-    fork_to_star_ratio: 0.166 # 1264 forks / 7598 stars
-    monthly_active_contributors: 19
-    download_velocity: 419042 # pypi:traceloop-sdk (weekly)
+    fork_to_star_ratio: 0.167 # 1269 forks / 7605 stars
+    monthly_active_contributors: 20
+    download_velocity: 372469 # pypi:traceloop-sdk (weekly)
     last_commit_days_ago: 1
     issue_quality_score: 3
     issue_quality_override: null
     provenance_score: 5
-    assay_score: 71
+    assay_score: 72
     pypi: traceloop-sdk
 
   signals:
@@ -80,7 +80,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -108,14 +108,14 @@
   languages: [ "python", "typescript", "javascript" ]
 
   assay:
-    fork_to_star_ratio: 0.116 # 4531 forks / 39047 stars
-    monthly_active_contributors: 18
-    download_velocity: 9525409 # npm:langfuse + pypi:langfuse (weekly)
+    fork_to_star_ratio: 0.116 # 4546 forks / 39147 stars
+    monthly_active_contributors: 19
+    download_velocity: 8764848 # npm:langfuse + pypi:langfuse (weekly)
     last_commit_days_ago: 0
     issue_quality_score: 2.5
     issue_quality_override: null
     provenance_score: 5
-    assay_score: 72
+    assay_score: 73
 
   signals:
     dependencies: [ "openai", "anthropic", "langchain", "llama-index", "litellm" ]
@@ -139,7 +139,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -168,14 +168,14 @@
   languages: [ "python" ]
 
   assay:
-    fork_to_star_ratio: 0.227 # 6832 forks / 30130 stars
-    monthly_active_contributors: 17
-    download_velocity: 4390543 # pypi:mlflow (weekly)
+    fork_to_star_ratio: 0.224 # 6874 forks / 30722 stars
+    monthly_active_contributors: 15
+    download_velocity: 4116664 # pypi:mlflow (weekly)
     last_commit_days_ago: 0
     issue_quality_score: 2.8
     issue_quality_override: null
     provenance_score: 3
-    assay_score: 73
+    assay_score: 72
 
   signals:
     dependencies:
@@ -207,7 +207,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -238,9 +238,9 @@
   languages: [ "python", "typescript", "javascript" ]
 
   assay:
-    fork_to_star_ratio: 0.109 # 3147 forks / 28850 stars
-    monthly_active_contributors: 50
-    download_velocity: 1199698 # npm:promptfoo + pypi:promptfoo (weekly)
+    fork_to_star_ratio: 0.11 # 3190 forks / 28950 stars
+    monthly_active_contributors: 47
+    download_velocity: 1107793 # npm:promptfoo + pypi:promptfoo (weekly)
     last_commit_days_ago: 0
     issue_quality_score: 3.3
     issue_quality_override: null
@@ -269,7 +269,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -296,14 +296,14 @@
   languages: [ "python" ]
 
   assay:
-    fork_to_star_ratio: 0.125 # 2553 forks / 20479 stars
-    monthly_active_contributors: 32
-    download_velocity: 766039 # pypi:deepeval (weekly)
-    last_commit_days_ago: 4
+    fork_to_star_ratio: 0.126 # 2584 forks / 20526 stars
+    monthly_active_contributors: 15
+    download_velocity: 732407 # pypi:deepeval (weekly)
+    last_commit_days_ago: 1
     issue_quality_score: 2.8
     issue_quality_override: null
     provenance_score: 3
-    assay_score: 69
+    assay_score: 64
 
   signals:
     dependencies: [ "openai", "anthropic", "langchain", "llama-index", "pydantic-ai" ]
@@ -327,7 +327,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -354,14 +354,14 @@
   languages: [ "typescript", "javascript", "markdown" ]
 
   assay:
-    fork_to_star_ratio: 0.085 # 30247 forks / 357272 stars
-    monthly_active_contributors: 3
+    fork_to_star_ratio: 0.085 # 30394 forks / 359164 stars
+    monthly_active_contributors: 2
     download_velocity: null # unpublished — category median
-    last_commit_days_ago: 1
+    last_commit_days_ago: 0
     issue_quality_score: 2
     issue_quality_override: null
     provenance_score: 5
-    assay_score: 53
+    assay_score: 51
 
   signals:
     dependencies: [ "@anthropic-ai/claude-code" ]
@@ -382,7 +382,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -414,10 +414,10 @@
   languages: [ "python" ]
 
   assay:
-    fork_to_star_ratio: 0.125 # 973 forks / 7770 stars
+    fork_to_star_ratio: 0.125 # 986 forks / 7892 stars
     monthly_active_contributors: 10
-    download_velocity: 89360 # pypi:nemoguardrails (weekly)
-    last_commit_days_ago: 6
+    download_velocity: 82998 # pypi:nemoguardrails (weekly)
+    last_commit_days_ago: 9
     issue_quality_score: 2.8
     issue_quality_override: null
     provenance_score: 4
@@ -447,7 +447,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -474,10 +474,10 @@
   languages: [ "python" ]
 
   assay:
-    fork_to_star_ratio: 0.149 # 481 forks / 3232 stars
+    fork_to_star_ratio: 0.149 # 483 forks / 3235 stars
     monthly_active_contributors: 0
-    download_velocity: 21545 # pypi:llm-guard (weekly)
-    last_commit_days_ago: 169
+    download_velocity: 21011 # pypi:llm-guard (weekly)
+    last_commit_days_ago: 172
     issue_quality_score: 2.3
     issue_quality_override: null
     provenance_score: 3
@@ -505,7 +505,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -532,9 +532,9 @@
   languages: [ "python", "typescript", "javascript" ]
 
   assay:
-    fork_to_star_ratio: 0.109 # 3147 forks / 28850 stars
-    monthly_active_contributors: 50
-    download_velocity: 1199698 # npm:promptfoo + pypi:promptfoo (weekly)
+    fork_to_star_ratio: 0.11 # 3190 forks / 28950 stars
+    monthly_active_contributors: 47
+    download_velocity: 1107793 # npm:promptfoo + pypi:promptfoo (weekly)
     last_commit_days_ago: 0
     issue_quality_score: 3
     issue_quality_override: null
@@ -563,7 +563,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -594,10 +594,10 @@
   languages: [ "python" ]
 
   assay:
-    fork_to_star_ratio: 0.118 # 1975 forks / 16687 stars
+    fork_to_star_ratio: 0.119 # 1991 forks / 16713 stars
     monthly_active_contributors: 0
-    download_velocity: 283710 # pypi:ragas (weekly)
-    last_commit_days_ago: 41
+    download_velocity: 259532 # pypi:ragas (weekly)
+    last_commit_days_ago: 44
     issue_quality_score: 2.3
     issue_quality_override: null
     provenance_score: 3
@@ -634,7 +634,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -661,14 +661,14 @@
   languages: [ "python" ]
 
   assay:
-    fork_to_star_ratio: 0.167 # 8921 forks / 53381 stars
-    monthly_active_contributors: 6
-    download_velocity: 329868 # pypi:llama_index (weekly)
-    last_commit_days_ago: 3
+    fork_to_star_ratio: 0.168 # 8961 forks / 53416 stars
+    monthly_active_contributors: 5
+    download_velocity: 284006 # pypi:llama_index (weekly)
+    last_commit_days_ago: 6
     issue_quality_score: 2.3
     issue_quality_override: null
     provenance_score: 4
-    assay_score: 64
+    assay_score: 62
 
   signals:
     dependencies:
@@ -703,7 +703,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -730,8 +730,8 @@
   languages: [ "python" ]
 
   assay:
-    fork_to_star_ratio: 0.122 # 11721 forks / 95882 stars
-    monthly_active_contributors: 83
+    fork_to_star_ratio: 0.123 # 11794 forks / 96191 stars
+    monthly_active_contributors: 92
     download_velocity: null # unpublished — category median
     last_commit_days_ago: 0
     issue_quality_score: 1.8
@@ -761,7 +761,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -792,14 +792,14 @@
   languages: [ "python", "typescript", "javascript" ]
 
   assay:
-    fork_to_star_ratio: 0.12 # 8496 forks / 70971 stars
-    monthly_active_contributors: 3
-    download_velocity: 609542 # pypi:mem0ai (weekly)
-    last_commit_days_ago: 9
+    fork_to_star_ratio: 0.12 # 8522 forks / 71081 stars
+    monthly_active_contributors: 2
+    download_velocity: 653514 # pypi:mem0ai (weekly)
+    last_commit_days_ago: 12
     issue_quality_score: 2.8
     issue_quality_override: null
     provenance_score: 3
-    assay_score: 56
+    assay_score: 54
     pypi: mem0ai
 
   signals:
@@ -832,7 +832,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -859,14 +859,14 @@
   languages: [ "python" ]
 
   assay:
-    fork_to_star_ratio: 0.104 # 3516 forks / 33912 stars
-    monthly_active_contributors: 10
-    download_velocity: 360071 # pypi:graphiti-core (weekly)
+    fork_to_star_ratio: 0.104 # 3534 forks / 33994 stars
+    monthly_active_contributors: 12
+    download_velocity: 418831 # pypi:graphiti-core (weekly)
     last_commit_days_ago: 0
     issue_quality_score: 2.5
     issue_quality_override: null
     provenance_score: 5
-    assay_score: 65
+    assay_score: 67
     pypi: graphiti-core
 
   signals:
@@ -890,7 +890,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -921,14 +921,14 @@
   languages: [ "typescript", "javascript", "markdown" ]
 
   assay:
-    fork_to_star_ratio: 0.085 # 30247 forks / 357272 stars
-    monthly_active_contributors: 3
+    fork_to_star_ratio: 0.085 # 30394 forks / 359164 stars
+    monthly_active_contributors: 2
     download_velocity: null # unpublished — category median
-    last_commit_days_ago: 1
+    last_commit_days_ago: 0
     issue_quality_score: 2
     issue_quality_override: null
     provenance_score: 5
-    assay_score: 51
+    assay_score: 49
 
   signals:
     dependencies: [ "@anthropic-ai/claude-code" ]
@@ -949,7 +949,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -977,9 +977,9 @@
   languages: [ "python", "typescript", "javascript" ]
 
   assay:
-    fork_to_star_ratio: 0.174 # 8163 forks / 46786 stars
+    fork_to_star_ratio: 0.175 # 8198 forks / 46911 stars
     monthly_active_contributors: 15
-    download_velocity: 14509186 # pypi:langgraph (weekly)
+    download_velocity: 13882248 # pypi:langgraph (weekly)
     last_commit_days_ago: 2
     issue_quality_score: 2.3
     issue_quality_override: null
@@ -1008,7 +1008,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -1036,14 +1036,14 @@
   languages: [ "markdown", "typescript", "javascript" ]
 
   assay:
-    fork_to_star_ratio: 0.089 # 30423 forks / 343533 stars
+    fork_to_star_ratio: 0.089 # 30570 forks / 344882 stars
     monthly_active_contributors: 1
     download_velocity: null # unpublished — category median
-    last_commit_days_ago: 13
+    last_commit_days_ago: 16
     issue_quality_score: 2.8
     issue_quality_override: null
     provenance_score: 5
-    assay_score: 49
+    assay_score: 47
 
   signals:
     dependencies: [ "@anthropic-ai/claude-code" ]
@@ -1064,7 +1064,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -1096,14 +1096,14 @@
   languages: [ "python" ]
 
   assay:
-    fork_to_star_ratio: 0.092 # 3655 forks / 39657 stars
-    monthly_active_contributors: 4
-    download_velocity: 1147198 # pypi:dspy (weekly)
+    fork_to_star_ratio: 0.092 # 3671 forks / 39709 stars
+    monthly_active_contributors: 5
+    download_velocity: 1104054 # pypi:dspy (weekly)
     last_commit_days_ago: 0
     issue_quality_score: 2
     issue_quality_override: null
     provenance_score: 4
-    assay_score: 52
+    assay_score: 54
 
   signals:
     dependencies: [ "openai", "anthropic", "langchain" ]
@@ -1127,7 +1127,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -1154,14 +1154,14 @@
   languages: [ "python" ]
 
   assay:
-    fork_to_star_ratio: 0.105 # 1496 forks / 14216 stars
-    monthly_active_contributors: 1
-    download_velocity: 1901468 # pypi:instructor (weekly)
-    last_commit_days_ago: 28
+    fork_to_star_ratio: 0.106 # 1512 forks / 14231 stars
+    monthly_active_contributors: 0
+    download_velocity: 1658080 # pypi:instructor (weekly)
+    last_commit_days_ago: 31
     issue_quality_score: 3.5
     issue_quality_override: null
     provenance_score: 3
-    assay_score: 48
+    assay_score: 43
     pypi: instructor
 
   signals:
@@ -1186,7 +1186,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -1213,14 +1213,14 @@
   languages: [ "python", "typescript", "javascript" ]
 
   assay:
-    fork_to_star_ratio: 0.218 # 14404 forks / 65941 stars
-    monthly_active_contributors: 21
-    download_velocity: 30376126 # pypi:litellm (weekly)
+    fork_to_star_ratio: 0.219 # 14489 forks / 66291 stars
+    monthly_active_contributors: 16
+    download_velocity: 30327272 # pypi:litellm (weekly)
     last_commit_days_ago: 0
     issue_quality_score: 2.8
     issue_quality_override: null
     provenance_score: 4
-    assay_score: 81
+    assay_score: 80
 
   signals:
     dependencies: [ "openai", "anthropic", "@anthropic-ai/sdk" ]
@@ -1246,7 +1246,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -1274,14 +1274,14 @@
   languages: [ "python", "typescript", "javascript" ]
 
   assay:
-    fork_to_star_ratio: 0.115 # 729 forks / 6334 stars
+    fork_to_star_ratio: 0.115 # 730 forks / 6336 stars
     monthly_active_contributors: 1
-    download_velocity: 539 # npm:helicone + pypi:helicone (weekly)
-    last_commit_days_ago: 13
+    download_velocity: 656 # npm:helicone + pypi:helicone (weekly)
+    last_commit_days_ago: 16
     issue_quality_score: 2
     issue_quality_override: null
     provenance_score: 3
-    assay_score: 36
+    assay_score: 35
 
   signals:
     dependencies: [ "openai", "anthropic", "@anthropic-ai/sdk", "langchain", "litellm" ]
@@ -1306,7 +1306,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -1333,14 +1333,14 @@
   languages: [ "python" ]
 
   assay:
-    fork_to_star_ratio: 0.1 # 773 forks / 7719 stars
+    fork_to_star_ratio: 0.1 # 776 forks / 7726 stars
     monthly_active_contributors: 0
-    download_velocity: 18102 # pypi:guardrails-ai (weekly)
-    last_commit_days_ago: 120
+    download_velocity: 15358 # pypi:guardrails-ai (weekly)
+    last_commit_days_ago: 123
     issue_quality_score: 2.8
     issue_quality_override: null
     provenance_score: 5
-    assay_score: 41
+    assay_score: 40
     pypi: guardrails-ai
 
   signals:
@@ -1367,7 +1367,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -1395,14 +1395,14 @@
   languages: [ "python", "typescript" ]
 
   assay:
-    fork_to_star_ratio: 0.105 # 2699 forks / 25822 stars
+    fork_to_star_ratio: 0.105 # 2704 forks / 25852 stars
     monthly_active_contributors: 0
-    download_velocity: 2360 # pypi:letta (weekly)
-    last_commit_days_ago: 67
+    download_velocity: 1992 # pypi:letta (weekly)
+    last_commit_days_ago: 70
     issue_quality_score: 2.5
     issue_quality_override: null
     provenance_score: 5
-    assay_score: 36
+    assay_score: 35
     pypi: letta
 
   signals:
@@ -1429,7 +1429,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -1456,10 +1456,10 @@
   languages: [ "python" ]
 
   assay:
-    fork_to_star_ratio: 0.107 # 3649 forks / 34173 stars
+    fork_to_star_ratio: 0.107 # 3659 forks / 34251 stars
     monthly_active_contributors: 14
-    download_velocity: 27063 # pypi:cognee (weekly)
-    last_commit_days_ago: 1
+    download_velocity: 24099 # pypi:cognee (weekly)
+    last_commit_days_ago: 4
     issue_quality_score: 2.5
     issue_quality_override: null
     provenance_score: 5
@@ -1487,7 +1487,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -1514,10 +1514,10 @@
   languages: [ "python" ]
 
   assay:
-    fork_to_star_ratio: 0.134 # 3660 forks / 27327 stars
-    monthly_active_contributors: 87
-    download_velocity: 143661 # pypi:haystack-ai (weekly)
-    last_commit_days_ago: 1
+    fork_to_star_ratio: 0.134 # 3671 forks / 27340 stars
+    monthly_active_contributors: 80
+    download_velocity: 141910 # pypi:haystack-ai (weekly)
+    last_commit_days_ago: 0
     issue_quality_score: 3.3
     issue_quality_override: null
     provenance_score: 5
@@ -1555,7 +1555,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
@@ -1581,14 +1581,14 @@
   languages: [ "python" ]
 
   assay:
-    fork_to_star_ratio: 0.155 # 9649 forks / 62248 stars
-    monthly_active_contributors: 45
-    download_velocity: 596227 # pypi:crewai (weekly)
+    fork_to_star_ratio: 0.155 # 9683 forks / 62338 stars
+    monthly_active_contributors: 44
+    download_velocity: 619215 # pypi:crewai (weekly)
     last_commit_days_ago: 0
     issue_quality_score: 2.0
     issue_quality_override: null
     provenance_score: 4
-    assay_score: 69
+    assay_score: 70
     pypi: crewai
 
   signals:
@@ -1615,7 +1615,7 @@
     verified: true
     verified_by: plumb-maintainers
     last_reviewed: 2026-06-22
-    last_auto_scored: 2026-12-25T13:16:55.264Z
+    last_auto_scored: 2026-12-28T15:50:37.025Z
     registry_version: "1.0.0"
     visibility: public
     org_id: null
